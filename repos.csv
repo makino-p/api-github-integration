@@ -1,0 +1,151 @@
+name,stars,forks,language,description,last_updated,open_issues
+getpython3.com,46,14,CSS,getpython3.com page and resources.,2018-06-08T16:26:41Z,8
+community-starter-kit,49,21,Python,Collection of resources for Python community organizers,2013-01-22T18:33:31Z,3
+psf-docs,22,7,Python,PSF Docs,2015-08-13T09:51:44Z,3
+historic-python-materials,22,12,Python,Contains some old pages from python.org,2012-05-11T16:33:10Z,0
+psf-chef,46,34,Ruby,Chef configuration and cookbooks for the Python Software Foundation,2020-02-13T13:34:53Z,1
+psfoutreach,7,6,Shell,PSF Outreach website,2012-10-05T17:31:05Z,9
+pythondotorg,1641,678,Python,Source code for python.org,2026-06-18T08:07:54Z,98
+mypy,20481,3213,Python,Optional static typing for Python,2026-06-19T17:16:56Z,3130
+raspberryio,228,37,Python,Source code for raspberry.io,2014-04-22T15:28:51Z,19
+pycon-code-of-conduct,114,90,,pycon code of conduct,2019-05-07T13:22:10Z,5
+peps,4952,1771,reStructuredText,Python Enhancement Proposals,2026-06-19T19:42:54Z,65
+psf-salt,122,64,Hurl,PSF infrastructure configuration,2026-04-30T04:50:29Z,44
+docsbuild-scripts,81,66,Python,scripts for building documentation on docs.python.org,2026-06-01T03:17:18Z,8
+planet,144,193,Python,Configuration for Python planets,2026-06-01T11:17:15Z,29
+typing,1760,299,Python,Python static typing home. Hosts the documentation and a user help forum.,2026-06-18T21:58:01Z,231
+speed.python.org,14,1,HTML,,2016-09-07T20:52:25Z,0
+typeshed,5081,2039,Python,"Collection of library stubs for Python, with static types",2026-06-20T00:44:38Z,360
+asyncio,1076,182,,asyncio historical repository,2021-04-28T17:37:52Z,86
+buildbot,7,7,Python,Fork of BuildBot formerly running on buildbot.python.org,2017-02-08T05:41:03Z,0
+psf-packages,8,3,HTML,Packages for the PSF infrastructure,2024-07-09T16:23:07Z,1
+typed_ast,233,53,C,Modified fork of CPython's ast module that parses `# type:` comments,2023-07-03T22:56:14Z,1
+the-knights-who-say-ni,86,33,Python,CLA enforcement bot for Python organization projects,2022-07-07T21:00:51Z,0
+devinabox,18,7,Python,Documentation and tools to help host a sprint on Python core development,2016-05-09T19:23:54Z,6
+pythontestdotnet,15,9,HTML,source of pythontest.net (resources used for Python test suite),2026-02-13T19:17:51Z,0
+pythonineducation.org,32,26,HTML,The pythonineducation.org website,2022-04-09T16:53:15Z,9
+tlsproxy,9,7,Python,,2016-06-18T16:27:14Z,0
+devguide,2085,1002,Python,The Python developer's guide,2026-06-18T20:22:03Z,107
+overload-sig,5,2,,"Discussion about discussion overload, see https://mail.python.org/mm3/mailman3/lists/overload-sig@python.org/",2023-12-02T16:53:56Z,3
+pyperformance,1020,204,Python,Python Performance Benchmark Suite,2026-06-17T20:33:43Z,71
+release-tools,59,48,Python,Scripts for making (C)Python releases,2026-06-16T06:13:38Z,25
+core-workflow,103,58,Python,Issue tracker for CPython's workflow,2025-10-01T09:32:20Z,9
+buildmaster-config,57,63,Python,Configuration for buildbot.python.org,2026-06-18T09:44:17Z,7
+cpython,73323,34750,Python,The Python programming language,2026-06-19T23:39:34Z,9329
+docker-bpo,14,14,Python,Docker image for bugs.python.org,2022-01-27T09:32:25Z,2
+bedevere,137,62,Python,A bot to help identify missing information for CPython pull requests,2026-06-17T13:48:14Z,13
+cpython-source-deps,28,49,,Source for packages that the cpython build process depends on,2026-06-09T14:56:59Z,0
+cpython-bin-deps,29,37,,Binaries that the cpython build process depends on,2026-06-09T16:37:30Z,0
+python-docs-fr,354,259,,Mirroir de https://git.afpy.org/AFPy/python-docs-fr,2025-11-22T13:30:01Z,1
+python-docs-theme,88,75,CSS,Sphinx theme for Python documentation,2026-06-04T11:45:58Z,15
+python-docs-hu,12,7,,Hungarian Translation of the Python Documentation,2026-06-19T16:52:40Z,0
+python-docs-ja,73,36,Makefile,Japanese Translation of the Python Documentation,2026-06-20T00:08:09Z,3
+python-docs-bn-in,5,1,Makefile,Bengali Translation of the Python Documentation,2025-05-25T06:27:56Z,4
+python-docs-pt-br,159,41,Python,Brazilian Portuguese translation of the Python Documentation,2026-06-19T23:56:16Z,17
+psf-infra-meta,11,6,,Meta-repository for PSF backed or managed systems. Created mainly for the issue tracker :),2022-04-08T09:26:49Z,45
+consul-operator,18,4,Go,A kubernetes operator for consul,2017-08-10T04:11:18Z,2
+redistributor-guide,8,2,,Guidance & recommendations for anyone publishing their own binary builds of CPython,2017-08-15T10:53:54Z,1
+psf-community-resources,13,4,,Short guides to PSF-related resources,2017-08-20T03:14:13Z,7
+miss-islington,115,42,Python,🐍🍒⛏🤖 - A bot for backporting and merging CPython pull requests,2026-06-17T14:29:12Z,3
+bpo-builder,7,3,Python,bugs.python.org builder image & other deployment artifacts,2018-05-18T23:29:39Z,5
+python-docs-ko,76,53,,Korean translation of the Python documentation,2026-06-13T04:12:34Z,379
+python-dev-survey,11,1,,Place for gathering feedback from the public on the Python Developers Survey,2018-03-28T16:47:38Z,12
+bugs.python.org,12,5,,Meta-issue tracker for bugs.python.org,2018-06-26T13:16:57Z,4
+python-docs-zh-tw,282,224,Python,Traditional Chinese (zh-tw) translation of the Python Documentation,2026-06-20T00:49:15Z,46
+blurb_it,31,21,Python,`blurb add` over the internet,2026-06-17T15:13:37Z,13
+python-docs-zh-cn,462,99,,Simplified Chinese translation of the Python documentation,2026-06-20T01:38:32Z,9
+mypy_extensions,154,36,Python,Extensions for mypy,2025-04-22T15:04:03Z,7
+steering-council,179,34,Makefile,Communications from the Steering Council,2026-04-17T16:04:15Z,10
+codespeed,39,21,Python,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,2026-06-18T10:40:59Z,11
+python-docs-it,14,11,,Italian translation of the Python documentation.,2024-06-18T22:26:00Z,5
+python-docs-es,363,411,Python,Spanish translation of the Python documentation.,2026-06-19T20:22:28Z,440
+getpython3.com,46,14,CSS,getpython3.com page and resources.,2018-06-08T16:26:41Z,8
+community-starter-kit,49,21,Python,Collection of resources for Python community organizers,2013-01-22T18:33:31Z,3
+psf-docs,22,7,Python,PSF Docs,2015-08-13T09:51:44Z,3
+historic-python-materials,22,12,Python,Contains some old pages from python.org,2012-05-11T16:33:10Z,0
+psf-chef,46,34,Ruby,Chef configuration and cookbooks for the Python Software Foundation,2020-02-13T13:34:53Z,1
+psfoutreach,7,6,Shell,PSF Outreach website,2012-10-05T17:31:05Z,9
+pythondotorg,1641,678,Python,Source code for python.org,2026-06-18T08:07:54Z,98
+mypy,20481,3213,Python,Optional static typing for Python,2026-06-19T17:16:56Z,3130
+raspberryio,228,37,Python,Source code for raspberry.io,2014-04-22T15:28:51Z,19
+pycon-code-of-conduct,114,90,,pycon code of conduct,2019-05-07T13:22:10Z,5
+peps,4952,1771,reStructuredText,Python Enhancement Proposals,2026-06-19T19:42:54Z,65
+psf-salt,122,64,Hurl,PSF infrastructure configuration,2026-04-30T04:50:29Z,44
+docsbuild-scripts,81,66,Python,scripts for building documentation on docs.python.org,2026-06-01T03:17:18Z,8
+planet,144,193,Python,Configuration for Python planets,2026-06-01T11:17:15Z,29
+typing,1760,299,Python,Python static typing home. Hosts the documentation and a user help forum.,2026-06-18T21:58:01Z,231
+speed.python.org,14,1,HTML,,2016-09-07T20:52:25Z,0
+typeshed,5081,2039,Python,"Collection of library stubs for Python, with static types",2026-06-20T00:44:38Z,360
+asyncio,1076,182,,asyncio historical repository,2021-04-28T17:37:52Z,86
+buildbot,7,7,Python,Fork of BuildBot formerly running on buildbot.python.org,2017-02-08T05:41:03Z,0
+psf-packages,8,3,HTML,Packages for the PSF infrastructure,2024-07-09T16:23:07Z,1
+typed_ast,233,53,C,Modified fork of CPython's ast module that parses `# type:` comments,2023-07-03T22:56:14Z,1
+the-knights-who-say-ni,86,33,Python,CLA enforcement bot for Python organization projects,2022-07-07T21:00:51Z,0
+devinabox,18,7,Python,Documentation and tools to help host a sprint on Python core development,2016-05-09T19:23:54Z,6
+pythontestdotnet,15,9,HTML,source of pythontest.net (resources used for Python test suite),2026-02-13T19:17:51Z,0
+pythonineducation.org,32,26,HTML,The pythonineducation.org website,2022-04-09T16:53:15Z,9
+tlsproxy,9,7,Python,,2016-06-18T16:27:14Z,0
+devguide,2085,1002,Python,The Python developer's guide,2026-06-18T20:22:03Z,107
+overload-sig,5,2,,"Discussion about discussion overload, see https://mail.python.org/mm3/mailman3/lists/overload-sig@python.org/",2023-12-02T16:53:56Z,3
+pyperformance,1020,204,Python,Python Performance Benchmark Suite,2026-06-17T20:33:43Z,71
+release-tools,59,48,Python,Scripts for making (C)Python releases,2026-06-16T06:13:38Z,25
+core-workflow,103,58,Python,Issue tracker for CPython's workflow,2025-10-01T09:32:20Z,9
+buildmaster-config,57,63,Python,Configuration for buildbot.python.org,2026-06-18T09:44:17Z,7
+cpython,73323,34750,Python,The Python programming language,2026-06-19T23:39:34Z,9329
+docker-bpo,14,14,Python,Docker image for bugs.python.org,2022-01-27T09:32:25Z,2
+bedevere,137,62,Python,A bot to help identify missing information for CPython pull requests,2026-06-17T13:48:14Z,13
+cpython-source-deps,28,49,,Source for packages that the cpython build process depends on,2026-06-09T14:56:59Z,0
+cpython-bin-deps,29,37,,Binaries that the cpython build process depends on,2026-06-09T16:37:30Z,0
+python-docs-fr,354,259,,Mirroir de https://git.afpy.org/AFPy/python-docs-fr,2025-11-22T13:30:01Z,1
+python-docs-theme,88,75,CSS,Sphinx theme for Python documentation,2026-06-04T11:45:58Z,15
+python-docs-hu,12,7,,Hungarian Translation of the Python Documentation,2026-06-19T16:52:40Z,0
+python-docs-ja,73,36,Makefile,Japanese Translation of the Python Documentation,2026-06-20T00:08:09Z,3
+python-docs-bn-in,5,1,Makefile,Bengali Translation of the Python Documentation,2025-05-25T06:27:56Z,4
+python-docs-pt-br,159,41,Python,Brazilian Portuguese translation of the Python Documentation,2026-06-19T23:56:16Z,17
+psf-infra-meta,11,6,,Meta-repository for PSF backed or managed systems. Created mainly for the issue tracker :),2022-04-08T09:26:49Z,45
+consul-operator,18,4,Go,A kubernetes operator for consul,2017-08-10T04:11:18Z,2
+redistributor-guide,8,2,,Guidance & recommendations for anyone publishing their own binary builds of CPython,2017-08-15T10:53:54Z,1
+psf-community-resources,13,4,,Short guides to PSF-related resources,2017-08-20T03:14:13Z,7
+miss-islington,115,42,Python,🐍🍒⛏🤖 - A bot for backporting and merging CPython pull requests,2026-06-17T14:29:12Z,3
+bpo-builder,7,3,Python,bugs.python.org builder image & other deployment artifacts,2018-05-18T23:29:39Z,5
+python-docs-ko,76,53,,Korean translation of the Python documentation,2026-06-13T04:12:34Z,379
+python-dev-survey,11,1,,Place for gathering feedback from the public on the Python Developers Survey,2018-03-28T16:47:38Z,12
+bugs.python.org,12,5,,Meta-issue tracker for bugs.python.org,2018-06-26T13:16:57Z,4
+python-docs-zh-tw,282,224,Python,Traditional Chinese (zh-tw) translation of the Python Documentation,2026-06-20T00:49:15Z,46
+blurb_it,31,21,Python,`blurb add` over the internet,2026-06-17T15:13:37Z,13
+python-docs-zh-cn,462,99,,Simplified Chinese translation of the Python documentation,2026-06-20T01:38:32Z,9
+mypy_extensions,154,36,Python,Extensions for mypy,2025-04-22T15:04:03Z,7
+steering-council,179,34,Makefile,Communications from the Steering Council,2026-04-17T16:04:15Z,10
+codespeed,39,21,Python,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,2026-06-18T10:40:59Z,11
+python-docs-it,14,11,,Italian translation of the Python documentation.,2024-06-18T22:26:00Z,5
+python-docs-es,363,411,Python,Spanish translation of the Python documentation.,2026-06-19T20:22:28Z,440
+getpython3.com,46,14,CSS,getpython3.com page and resources.,2018-06-08T16:26:41Z,8
+community-starter-kit,49,21,Python,Collection of resources for Python community organizers,2013-01-22T18:33:31Z,3
+psf-docs,22,7,Python,PSF Docs,2015-08-13T09:51:44Z,3
+historic-python-materials,22,12,Python,Contains some old pages from python.org,2012-05-11T16:33:10Z,0
+psf-chef,46,34,Ruby,Chef configuration and cookbooks for the Python Software Foundation,2020-02-13T13:34:53Z,1
+psfoutreach,7,6,Shell,PSF Outreach website,2012-10-05T17:31:05Z,9
+pythondotorg,1641,678,Python,Source code for python.org,2026-06-18T08:07:54Z,98
+mypy,20481,3213,Python,Optional static typing for Python,2026-06-19T17:16:56Z,3130
+raspberryio,228,37,Python,Source code for raspberry.io,2014-04-22T15:28:51Z,19
+pycon-code-of-conduct,114,90,,pycon code of conduct,2019-05-07T13:22:10Z,5
+peps,4952,1771,reStructuredText,Python Enhancement Proposals,2026-06-19T19:42:54Z,65
+psf-salt,122,64,Hurl,PSF infrastructure configuration,2026-04-30T04:50:29Z,44
+docsbuild-scripts,81,66,Python,scripts for building documentation on docs.python.org,2026-06-01T03:17:18Z,8
+planet,144,193,Python,Configuration for Python planets,2026-06-01T11:17:15Z,29
+typing,1760,299,Python,Python static typing home. Hosts the documentation and a user help forum.,2026-06-18T21:58:01Z,231
+speed.python.org,14,1,HTML,,2016-09-07T20:52:25Z,0
+typeshed,5081,2039,Python,"Collection of library stubs for Python, with static types",2026-06-20T00:44:38Z,360
+asyncio,1076,182,,asyncio historical repository,2021-04-28T17:37:52Z,86
+buildbot,7,7,Python,Fork of BuildBot formerly running on buildbot.python.org,2017-02-08T05:41:03Z,0
+psf-packages,8,3,HTML,Packages for the PSF infrastructure,2024-07-09T16:23:07Z,1
+typed_ast,233,53,C,Modified fork of CPython's ast module that parses `# type:` comments,2023-07-03T22:56:14Z,1
+the-knights-who-say-ni,86,33,Python,CLA enforcement bot for Python organization projects,2022-07-07T21:00:51Z,0
+devinabox,18,7,Python,Documentation and tools to help host a sprint on Python core development,2016-05-09T19:23:54Z,6
+pythontestdotnet,15,9,HTML,source of pythontest.net (resources used for Python test suite),2026-02-13T19:17:51Z,0
+pythonineducation.org,32,26,HTML,The pythonineducation.org website,2022-04-09T16:53:15Z,9
+tlsproxy,9,7,Python,,2016-06-18T16:27:14Z,0
+devguide,2085,1002,Python,The Python developer's guide,2026-06-18T20:22:03Z,107
+overload-sig,5,2,,"Discussion about discussion overload, see https://mail.python.org/mm3/mailman3/lists/overload-sig@python.org/",2023-12-02T16:53:56Z,3
+pyperformance,1020,204,Python,Python Performance Benchmark Suite,2026-06-17T20:33:43Z,71
+release-tools,59,48,Python,Scripts for making (C)Python releases,2026-06-16T06:13:38Z,25

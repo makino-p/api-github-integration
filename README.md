@@ -82,6 +82,7 @@ pip install requests
 
 | File | Description |
 |---|---|
+| `.git` | Generated output |
 | `repos.csv` | Generated output |
 
 ---
@@ -90,7 +91,7 @@ pip install requests
 
 - **Lines of code**: 333
 - **Functions**: 10
-- **Output files**: 1
+- **Output files**: 2
 
 ---
 
